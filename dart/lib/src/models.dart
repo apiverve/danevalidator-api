@@ -82,7 +82,7 @@ class DanevalidatorDataParsed {
   String? protocol;
   String? hostname;
   num? ttl;
-  String? class;
+  String? classValue;
   num? usage;
   num? selector;
   num? matching;
@@ -95,7 +95,7 @@ class DanevalidatorDataParsed {
     this.protocol,
     this.hostname,
     this.ttl,
-    this.class,
+    this.classValue,
     this.usage,
     this.selector,
     this.matching,
@@ -109,7 +109,7 @@ class DanevalidatorDataParsed {
       protocol: json['protocol'],
       hostname: json['hostname'],
       ttl: json['ttl'],
-      class: json['class'],
+      classValue: json['class'],
       usage: json['usage'],
       selector: json['selector'],
       matching: json['matching'],
